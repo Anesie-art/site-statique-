@@ -1,0 +1,209 @@
+body {
+    margin: 0;
+    color: #152237;
+    background: white;
+}
+
+header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #152237;
+    height: 80px;
+    gap: 80px;
+}
+
+header img {
+    height: 30px;
+}
+
+header nav {
+    color: white;
+}
+
+.search-bar {
+    display: flex;
+    width: 477px;
+    height: 40px;
+    align-items: center;
+    border: 1px solid white;
+    border-radius: 5px;
+}
+
+.search-bar input {
+    width: 100%;
+    height: 100%;
+    padding: 0.55rem 0.75rem;
+    border: none;
+    outline: none;
+    background-color: transparent;
+    color: white;
+}
+
+.search-bar button {
+    background-color: transparent;
+    border-style: none;
+    color: white;
+} 
+
+.search-input::placeholder {
+    color: white;
+}
+
+.button {
+    top: 20px;
+    left: 1300px;
+    border-radius: 6px;
+    padding: 0.5rem 1rem;
+    text-decoration: none;
+    align-items: center;
+    justify-content: center;
+    background-color: #152237;
+    color: white;
+}
+
+.btn-login {
+    color: #152237;
+    background-color: white;
+    border: 1px solid white;
+    
+}
+
+.btn-register {
+    color: #152237;
+    background-color: #39d58a;
+    border: none
+}
+
+.hero {
+    display: grid;
+    min-height: 420px;
+    background : linear-gradient(#44dd89ab, #15b6e29c), url("projet 01/bg-header.png") center 48% / cover no-repeat;
+    color: #152237;
+    text-align: center;
+    place-items: center;
+    padding: 4rem 1.5rem;
+}
+
+.hero-content {
+    max-width: 780px; 
+}
+.hero-content h1 {
+    margin: 0 0 .5rem ;
+    font-size: 2.5rem;
+}
+.hero-content p {
+    margin: 0 0 1.5rem;
+    font-size: 1.2rem;
+}
+
+.hero-content button {
+    color: #152237;
+    border: none;
+    border-radius: 6px;
+    width: 120px;
+    height: 30px;
+}
+
+.image-container {
+    position: relative;
+    aspect-ratio: 1.55/1;
+    margin-bottom: 0.8rem;
+    border-radius: 4px;
+}
+
+.prix {
+    position : absolute;
+    right: 2.6rem;
+    bottom: 0;
+    background-color: #152237;
+    color: white;
+    padding: 0.28rem 0.7rem;
+    border-radius: 10px;
+
+}
+
+del {
+    font-size: 0.7em;
+}
+
+.formations-container {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1.4rem;
+}
+
+.formation-card {
+    min-width: 0;
+}
+
+.image-container img {
+    width: 250px;
+}
+
+.container {
+    max-width: 1200px;
+    margin-inline: auto;
+}
+
+.button-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.note {
+    color: #FFC700;
+}
+
+.formation-card p {
+    margin: 0;
+}
+
+
+.hero-1 {
+    background-color: white;
+    color: #152237;
+}
+
+.revert {
+    color: white;
+    background: #152237;
+}
+.revert .prix, .revert a {
+    color: #152237;
+    background: white;
+}
+.section {
+    padding: 20px;
+}
+
+.client-avis {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.4rem;
+}
+
+.client-avis-text img {
+    border-radius: 70px;
+}
+
+.Avis {
+    justify-content: center;
+    text-align: center;
+}
+
+.avantage {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.4rem;
+}
+
+.AK {
+    width: 600px;
+}
+
+.Avantages {
+    background-color: #F5F5F5;
+}
